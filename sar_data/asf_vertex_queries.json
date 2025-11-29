@@ -1,0 +1,27 @@
+{
+  "api_endpoint": "https://api.daac.asf.alaska.edu/services/search/param",
+  "queries": {
+    "before_flood": {
+      "parameters": {
+        "platform": "Sentinel-1A",
+        "processingLevel": "GRD_HD",
+        "beamMode": "IW",
+        "start": "2015-11-01",
+        "end": "2015-11-05",
+        "output": "json",
+        "polygon": "-79.96,32.7765,-79.9311,32.7765,-79.9311,32.8,-79.96,32.8,-79.96,32.7765"
+      }
+    },
+    "after_flood": {
+      "parameters": {
+        "platform": "Sentinel-1A",
+        "processingLevel": "GRD_HD",
+        "beamMode": "IW",
+        "start": "2015-11-15",
+        "end": "2015-11-30",
+        "output": "json",
+        "polygon": "-79.96,32.7765,-79.9311,32.7765,-79.9311,32.8,-79.96,32.8,-79.96,32.7765"
+      }
+    }
+  }
+}

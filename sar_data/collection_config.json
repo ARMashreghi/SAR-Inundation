@@ -1,0 +1,43 @@
+{
+  "location": {
+    "name": "Charleston Peninsula, SC",
+    "bbox": {
+      "min_lon": -79.96,
+      "max_lon": -79.9311,
+      "min_lat": 32.7765,
+      "max_lat": 32.8
+    },
+    "center": {
+      "lon": -79.9311,
+      "lat": 32.7765
+    }
+  },
+  "temporal": {
+    "before_flood": {
+      "start": "2015-11-01",
+      "end": "2015-11-05"
+    },
+    "after_flood": {
+      "start": "2015-11-15",
+      "end": "2015-11-30"
+    }
+  },
+  "sar_params": {
+    "sensor": "Sentinel-1",
+    "product_type": "GRD",
+    "mode": "IW",
+    "polarization": [
+      "VV",
+      "VH"
+    ],
+    "orbit_direction": [
+      "ASCENDING",
+      "DESCENDING"
+    ]
+  },
+  "output": {
+    "format": "GeoTIFF",
+    "projection": "EPSG:32617",
+    "output_dir": "sar_data"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "api_endpoint": "https://scihub.copernicus.eu/dhus/search",
+  "queries": {
+    "before_flood": {
+      "url": "https://scihub.copernicus.eu/dhus/search?q=platformname:Sentinel-1 AND producttype:GRD AND beginposition:[2015-11-01T00:00:00.000Z TO 2015-11-05T23:59:59.999Z] AND footprint:\"Intersects(POLYGON((-79.96 32.7765, -79.9311 32.7765, -79.9311 32.8, -79.96 32.8, -79.96 32.7765)))\"",
+      "description": "Before flood SAR imagery query"
+    },
+    "after_flood": {
+      "url": "https://scihub.copernicus.eu/dhus/search?q=platformname:Sentinel-1 AND producttype:GRD AND beginposition:[2015-11-15T00:00:00.000Z TO 2015-11-30T23:59:59.999Z] AND footprint:\"Intersects(POLYGON((-79.96 32.7765, -79.9311 32.7765, -79.9311 32.8, -79.96 32.8, -79.96 32.7765)))\"",
+      "description": "After flood SAR imagery query"
+    }
+  },
+  "authentication": {
+    "note": "Requires Copernicus Open Access Hub account credentials",
+    "username": "YOUR_USERNAME",
+    "password": "YOUR_PASSWORD"
+  }
+}

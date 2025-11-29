@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Earth Engine credentials
+.config/earthengine/
+*.json.credentials
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large data files (keep structure, ignore large downloads)
+sar_data/maps/*.tif
+sar_data/maps/*.tiff
+sar_data/maps/*.nc
+sar_data/maps/*.h5
+sar_data/maps/*.hdf5
+downloads/
+*.zip
+*.tar.gz
+
+# Keep configuration and query files, but not large outputs
+!sar_data/collection_config.json
+!sar_data/*.json
+!sar_data/*.py
+!sar_data/*.md
+!sar_data/*.sh
+
+# Logs
+*.log
+
